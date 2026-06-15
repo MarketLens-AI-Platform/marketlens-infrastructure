@@ -1,0 +1,30 @@
+# Local .terraform directories
+**/.terraform/*
+
+# .tfstate files
+*.tfstate
+*.tfstate.*
+
+# Crash log files
+crash.log
+crash.*.log
+
+# Exclude terraform.tfvars and *.auto.tfvars if they contain secrets
+# terraform.tfvars
+# *.auto.tfvars
+
+# Ignore override files as they are usually used for local override
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Include override files you do wish to add to git
+# !example_override.tf
+
+# Include lock file for provider version consistency
+# !.terraform.lock.hcl
+
+# Ignore CLI configuration files
+.terraformrc
+terraform.rc
